@@ -1,18 +1,15 @@
-# WoTOfflineHangar0.7.1
+# WoTOfflineHangar0.7.1.1
 Hello, dear developers and players!
 
-The code below represents a standard Offline Hangar modification for the game version 0.7.1. It will allow you to view vehicles, modules, the old interface, etc. This modification is non-commercial, and all rights to the "World of Tanks" trademark and game resources belong to Wargaming.net or Lesta Games. The author of the project makes no claim to the intellectual property of these companies.
+The code below represents a standard Offline Hangar modification for the game version 0.7.1.1 It will allow you to view vehicles, modules, the old interface, etc. This modification is non-commercial, and all rights to the "World of Tanks" trademark and game resources belong to Wargaming.net or Lesta Games. The author of the project makes no claim to the intellectual property of these companies.
 
 ![Описание изображения](shot_011.jpg)
-Download client: https://archive.org/download/world-of-tanks-0.07.01.01.00-na-0023-sd.7z/World_of_Tanks_0.07.01.01.00_NA_0023_SD.7z
-
-Download torrent client: https://archive.org/download/world-of-tanks-0.07.01.01.00-na-0023-sd.7z/world-of-tanks-0.07.01.01.00-na-0023-sd.7z_archive.torrent
 
 Requires [Python 2.6.6 x32](https://www.python.org/downloads/release/python-266/) to be compiled and used in the game or extract two files from [this archive](https://k2mg.net/res/storage/python26.7z) into your PjOrion folder and change your Python library to python26.dll via Terminal -> Settings -> Basic setup.
 ________________________________________
 [RU] Отказ от ответственности
 
-Данный проект является некоммерческой модификацией для устаревшей версии игры World of Tanks (0.7.1), созданной исключительно в ознакомительных и исследовательских целях.
+Данный проект является некоммерческой модификацией для устаревшей версии игры World of Tanks (0.7.1.1), созданной исключительно в ознакомительных и исследовательских целях.
 Важные положения:
 1.	Этот проект не содержит серверного ПО (BigWorld Server), не эмулирует сетевые протоколы для многопользовательской игры и не позволяет обходить систему авторизации официальных серверов. 
 2.	Весь функционал реализован через перехват локальных вызовов клиента (Client-side mocking). Изменения в Login.py позволяют перенаправить логику входа на локальный скрипт Manager.py. 
@@ -22,7 +19,7 @@ ________________________________________
 ________________________________________
 [EN] Disclaimer
 
-This project is a non-commercial modification for the legacy version of World of Tanks (0.7.1), created solely for educational and research purposes.
+This project is a non-commercial modification for the legacy version of World of Tanks (0.7.1.1), created solely for educational and research purposes.
 Key Points:
 1.	This project does not contain server-side software (BigWorld Server), does not emulate network protocols for multiplayer, and does not bypass official server authentication. 
 2.	All functionality is implemented by mocking client-side calls. Modifications in Login.py redirect the login flow to the local Manager.py script. 
